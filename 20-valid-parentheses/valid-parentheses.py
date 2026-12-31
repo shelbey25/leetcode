@@ -6,21 +6,21 @@ class Solution:
                 list_s.append(l)
             elif l == ")":
                 if list_s and list_s[-1] == "(":
-                    list_s = list_s[:-1]
+                    list_s.pop()
                 else:
                     return False
             elif l == "[":
                 list_s.append(l)
             elif l == "]":
                 if list_s and list_s[-1] == "[":
-                    list_s = list_s[:-1]
+                    list_s.pop()
                 else:
                     return False
             elif l == "{":
                 list_s.append(l)
             elif l == "}":
                 if list_s and list_s[-1] == "{":
-                    list_s = list_s[:-1]
+                    list_s.pop()
                 else:
                     return False
         if len(list_s) > 0:
